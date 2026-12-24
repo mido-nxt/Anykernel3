@@ -412,8 +412,8 @@ if [ -f version ]; then
 fi;
 ui_print "=====================================";
 ui_print "|  Kernel         : HYPER KERNEL    |";
-ui_print "|  Device         : Mi8953          |";
-ui_print "|  Linux version  : 4.19.325        |";
+ui_print "|  Device         : mido            |";
+ui_print "|  Linux version  : 5.4.302         |";
 ui_print "|  Maintainer     : NRanjan-17      |";
 ui_print "|===================================|";
 ui_print "|      AnyKernel3 by osm0sis        |";
