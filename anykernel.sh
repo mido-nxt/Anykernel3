@@ -8,16 +8,7 @@ do.devicecheck=1
 do.modules=0
 do.cleanup=1
 do.cleanuponabort=0
-device.name1=vince
-device.name2=ysl
-device.name3=rosy
-device.name4=tiffany
-device.name5=daisy
-device.name6=sakura
-device.name7=daikura
-device.name8=mido
-device.name9=Mi8953v1
-device.name10=Mi8953v2
+device.name1=mido
 supported.versions=
 supported.patchlevels=
 '; } # end properties
